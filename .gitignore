@@ -1,0 +1,15 @@
+node_modules/
+build/
+coverage/
+*.log
+.DS_Store
+
+# secrets and local settings
+.env
+.env.*
+!.env.example
+nodemon.json
+
+# user uploads
+backend/uploads/images/*
+!backend/uploads/images/.gitkeep
